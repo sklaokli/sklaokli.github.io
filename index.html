@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sorawit Klaokliang — sklaokli</title>
-  <meta name="description" content="Sorawit Klaokliang (sklaokli) — Software engineering student at 42 Bangkok & KMITL writing C, C++, UNIX tools, and Linux infrastructure from first principles." />
+  <meta name="description" content="Sorawit Klaokliang (sklaokli) — Software engineer in Bangkok building UNIX shells, HTTP/1.1 servers, 3D ray tracers, and Linux tooling from first principles." />
   <meta property="og:title" content="Sorawit Klaokliang (sklaokli)" />
-  <meta property="og:description" content="Software engineering student at 42 Bangkok & KMITL. C, C++, UNIX, Docker, Linux." />
+  <meta property="og:description" content="Software engineer in Bangkok. C, C++, UNIX systems, networking, graphics, and Linux." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sklaokli.github.io/" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -37,13 +37,12 @@
     <main id="top">
       <section class="intro">
         <p class="intro-lead">
-          Software engineering student at <a href="https://42bangkok.com" target="_blank" rel="noopener">42 Bangkok</a>
-          and KMITL in Bangkok, Thailand.
+          Software engineer in Bangkok focused on low-level systems, networking, and Linux tooling.
         </p>
         <p>
-          I walked into the May 2024 Piscine with zero programming background and got hooked on building
-          things from scratch to see how they actually work under the hood—UNIX shells, a non-blocking
-          HTTP/1.1 server, a 3D ray tracer, multi-container stacks, and a keyboard-only Linux environment.
+          I like understanding software by building the moving parts myself—non-blocking HTTP servers,
+          UNIX shells, concurrent simulations, 3D ray tracers, containerized stacks, and a keyboard-driven
+          Linux environment.
         </p>
         <p class="intro-links">
           <a href="https://github.com/sklaokli" target="_blank" rel="noopener">GitHub</a>
@@ -61,7 +60,7 @@
           </a>
           <figcaption>
             <span>fig. 01</span>
-            <a href="https://github.com/sklaokli/miniRT" target="_blank" rel="noopener">miniRT</a> &mdash; ray&ndash;object math, lighting &amp; shadows in C
+            <a href="https://github.com/sklaokli/miniRT" target="_blank" rel="noopener">miniRT</a> &mdash; ray&ndash;object intersections, lighting &amp; shadows in C
           </figcaption>
         </figure>
         <figure class="figure">
@@ -70,7 +69,7 @@
           </a>
           <figcaption>
             <span>fig. 02</span>
-            <a href="https://github.com/sklaokli/so_long" target="_blank" rel="noopener">so_long</a> &mdash; 2D tile renderer &amp; flood-fill validation
+            <a href="https://github.com/sklaokli/so_long" target="_blank" rel="noopener">so_long</a> &mdash; 2D tile engine &amp; flood-fill map validation
           </figcaption>
         </figure>
       </section>
@@ -78,8 +77,8 @@
       <section id="work" class="block">
         <div class="block-head">
           <h2>Selected Work</h2>
-          <a class="muted-link" href="https://github.com/sklaokli/42-school" target="_blank" rel="noopener">
-            all 42 projects &rarr;
+          <a class="muted-link" href="https://github.com/sklaokli?tab=repositories" target="_blank" rel="noopener">
+            all repositories &rarr;
           </a>
         </div>
 
@@ -88,10 +87,10 @@
             <div class="project-meta">
               <a class="project-title" href="https://github.com/sklaokli/webserv" target="_blank" rel="noopener">webserv</a>
               <span class="project-tech">C++98 &middot; poll() &middot; HTTP/1.1 &middot; CGI</span>
-              <span class="project-status status-active">building</span>
+              <span class="project-status status-active">networking</span>
             </div>
             <p class="project-desc">
-              Non-blocking HTTP/1.1 web server written from scratch with I/O multiplexing, NGINX-style config parsing, static/dynamic routing, and CGI execution.
+              Non-blocking HTTP/1.1 server written from scratch with I/O multiplexing, NGINX-style config parsing, static/dynamic routing, and CGI execution.
             </p>
           </li>
 
@@ -99,10 +98,10 @@
             <div class="project-meta">
               <a class="project-title" href="https://github.com/sklaokli/Inception" target="_blank" rel="noopener">Inception</a>
               <span class="project-tech">Docker Compose &middot; Debian &middot; NGINX &middot; MariaDB &middot; Redis</span>
-              <span class="project-status">125/100</span>
+              <span class="project-status">infrastructure</span>
             </div>
             <p class="project-desc">
-              Multi-container infrastructure built from custom Dockerfiles on Debian Bookworm—TLS NGINX reverse proxy, WordPress/PHP-FPM, MariaDB, Redis, Adminer, GoAccess, and FTP.
+              Multi-container stack built from custom Debian Bookworm images: TLS NGINX reverse proxy, WordPress/PHP-FPM, MariaDB, Redis cache, Adminer, GoAccess, and FTP.
             </p>
           </li>
 
@@ -110,10 +109,10 @@
             <div class="project-meta">
               <a class="project-title" href="https://github.com/sklaokli/miniRT" target="_blank" rel="noopener">miniRT</a>
               <span class="project-tech">C &middot; MLX42 &middot; linear algebra</span>
-              <span class="project-status">105/100</span>
+              <span class="project-status">graphics</span>
             </div>
             <p class="project-desc">
-              Minimal 3D ray tracing engine parsing <code>.rt</code> scenes with camera transforms, sphere/plane/cylinder intersections, diffuse lighting, and shadow rays.
+              Minimal 3D ray tracing engine parsing <code>.rt</code> scenes with camera projection, sphere/plane/cylinder intersections, diffuse lighting, and shadow rays.
             </p>
           </li>
 
@@ -121,7 +120,7 @@
             <div class="project-meta">
               <a class="project-title" href="https://github.com/sklaokli/minishell" target="_blank" rel="noopener">minishell</a>
               <span class="project-tech">C &middot; POSIX &middot; AST &middot; pipes &middot; signals</span>
-              <span class="project-status">95/100</span>
+              <span class="project-status">unix</span>
             </div>
             <p class="project-desc">
               POSIX-style UNIX shell with a hand-written lexer and AST parser supporting pipelines, redirections, heredocs, variable expansion, signal handling, and built-ins.
@@ -132,10 +131,10 @@
             <div class="project-meta">
               <a class="project-title" href="https://github.com/sklaokli/philosophers" target="_blank" rel="noopener">philosophers</a>
               <span class="project-tech">C &middot; pthreads &middot; mutexes</span>
-              <span class="project-status">100/100</span>
+              <span class="project-status">concurrency</span>
             </div>
             <p class="project-desc">
-              Dining Philosophers concurrency simulation preventing deadlocks, data races, and starvation using POSIX threads and fine-grained mutex locking.
+              Multithreaded Dining Philosophers simulation preventing deadlocks, data races, and starvation using POSIX threads and fine-grained mutex locking.
             </p>
           </li>
 
@@ -143,10 +142,10 @@
             <div class="project-meta">
               <a class="project-title" href="https://github.com/sklaokli/so_long" target="_blank" rel="noopener">so_long</a>
               <span class="project-tech">C &middot; MLX42 &middot; 2D</span>
-              <span class="project-status">100/100</span>
+              <span class="project-status">games</span>
             </div>
             <p class="project-desc">
-              Top-down 2D tile game with sprite rendering, keyboard event loop, and flood-fill path validation. First graphical project and what got me curious about game development.
+              Top-down 2D tile game with sprite rendering, event loops, and flood-fill path validation—the project that sparked my interest in game development.
             </p>
           </li>
 
@@ -154,21 +153,10 @@
             <div class="project-meta">
               <a class="project-title" href="https://github.com/sklaokli/dotfiles" target="_blank" rel="noopener">dotfiles</a>
               <span class="project-tech">Bash &middot; Neovim &middot; tmux &middot; Ghostty &middot; GNOME &middot; keyd</span>
-              <span class="project-status">daily</span>
+              <span class="project-status">linux</span>
             </div>
             <p class="project-desc">
-              Idempotent Debian/Ubuntu workstation setup split into <code>--minimal</code> (CLI/server) and <code>--full</code> (desktop) profiles, verified with <code>shellcheck</code> and Docker container tests.
-            </p>
-          </li>
-
-          <li class="project-row">
-            <div class="project-meta">
-              <a class="project-title" href="https://github.com/sklaokli/42-school" target="_blank" rel="noopener">42-school</a>
-              <span class="project-tech">C &middot; C++98 &middot; Makefile &middot; Norminette</span>
-              <span class="project-status">14/16</span>
-            </div>
-            <p class="project-desc">
-              Curriculum hub indexing every Common Core repository—including <code>libft</code> (125), <code>get_next_line</code> (125), <code>minitalk</code> (125), <code>push_swap</code> (118), <code>born2beroot</code> (120), and <code>cpp00&ndash;09</code>.
+              Idempotent Debian/Ubuntu keyboard-first workstation setup with <code>--minimal</code> (CLI/server) and <code>--full</code> (desktop) profiles, linted with <code>shellcheck</code> and tested in Docker.
             </p>
           </li>
         </ul>
@@ -178,29 +166,22 @@
         <h2>Background</h2>
         <dl class="kv-list">
           <div class="kv-row">
-            <dt>2024 &ndash; now</dt>
+            <dt>Interests</dt>
             <dd>
-              <strong>42 Bangkok &middot; Common Core</strong> &mdash; Peer-evaluated, project-based CS curriculum with no lectures.
-              14/16 projects completed; Exam Ranks 02, 03, 04, and 05 all passed at 100/100 under zero-leak and 42 Norm constraints.
+              Game development, DevOps &amp; infrastructure, UNIX systems internals, and computer graphics.
             </dd>
           </div>
           <div class="kv-row">
-            <dt>May 2024</dt>
+            <dt>Education</dt>
             <dd>
-              <strong>42 Bangkok &middot; Piscine</strong> &mdash; Four-week intensive C and UNIX immersion starting from zero prior coding experience.
+              <strong>KMITL</strong> (King Mongkut&rsquo;s Institute of Technology Ladkrabang) &amp;
+              <a href="https://42bangkok.com" target="_blank" rel="noopener"><strong>42 Bangkok</strong></a>
+              (project-based systems engineering curriculum; <a href="https://github.com/sklaokli/42-school" target="_blank" rel="noopener">coursework index</a>).
             </dd>
           </div>
           <div class="kv-row">
-            <dt>University</dt>
-            <dd>
-              <strong>KMITL</strong> &mdash; King Mongkut&rsquo;s Institute of Technology Ladkrabang, Bangkok.
-            </dd>
-          </div>
-          <div class="kv-row">
-            <dt>Up next</dt>
-            <dd>
-              Finishing <code>webserv</code> and <code>ft_transcendence</code>, then diving into game development, DevOps/infrastructure, UNIX internals, and computer graphics.
-            </dd>
+            <dt>Based in</dt>
+            <dd>Bangkok, Thailand.</dd>
           </div>
         </dl>
       </section>
