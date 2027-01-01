@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorawit Klaokliang (sklaokli) — Systems & Software Engineering</title>
+  <meta name="description" content="Portfolio of Sorawit Klaokliang (sklaokli) — 42 Bangkok & KMITL student building UNIX shells, HTTP/1.1 servers, 3D ray tracers, and containerized infrastructure from first principles." />
+  <meta property="og:title" content="Sorawit Klaokliang (sklaokli)" />
+  <meta property="og:description" content="Systems & software engineering student at 42 Bangkok & KMITL. C, C++, UNIX, Docker, Linux." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sklaokli.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      const preferred = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", saved || preferred);
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>sklaokli</span>
+      </a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme (Mocha / Latte)">
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="pill">
+        <span class="pill-dot" aria-hidden="true"></span>
+        Bangkok, Thailand &middot; 42 Bangkok &amp; KMITL
+      </div>
+      <h1>Sorawit Klaokliang</h1>
+      <p class="hero-lead">
+        Software engineering student focused on <strong>systems programming</strong>,
+        <strong>concurrency</strong>, <strong>networking</strong>, and <strong>Linux tooling</strong>—learning
+        from first principles by building UNIX shells, HTTP/1.1 servers, 3D ray tracers, and
+        containerized infrastructure from scratch.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/sklaokli" target="_blank" rel="noopener">
+          GitHub
+          <span aria-hidden="true">&nearr;</span>
+        </a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/sorawit-klaokliang/" target="_blank" rel="noopener">
+          LinkedIn
+          <span aria-hidden="true">&nearr;</span>
+        </a>
+        <a class="btn btn-ghost" href="mailto:sklaokli@gmail.com">
+          sklaokli@gmail.com
+        </a>
+      </div>
+
+      <dl class="metrics" aria-label="42 Bangkok highlights">
+        <div class="metric">
+          <dt>42 Common Core</dt>
+          <dd>14 / 16 <span class="metric-note">completed</span></dd>
+        </div>
+        <div class="metric">
+          <dt>Exam Ranks 02–05</dt>
+          <dd>100 / 100 <span class="metric-note">all four</span></dd>
+        </div>
+        <div class="metric">
+          <dt>Full Bonus Scores</dt>
+          <dd>5&times; 125 <span class="metric-note">incl. Inception</span></dd>
+        </div>
+        <div class="metric">
+          <dt>Zero to Systems</dt>
+          <dd>May 2024 <span class="metric-note">&rarr; present</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h2>Featured Projects</h2>
+        </div>
+        <a class="section-link" href="https://github.com/sklaokli/42-school" target="_blank" rel="noopener">
+          All 16 Common Core projects &rarr;
+        </a>
+      </div>
+
+      <!-- Visual Spotlight -->
+      <div class="spotlight-grid">
+        <article class="card card-visual">
+          <a class="media-frame" href="https://github.com/sklaokli/miniRT" target="_blank" rel="noopener">
+            <img src="assets/minirt-preview.png" alt="miniRT 3D ray tracer rendering of garden.rt scene" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <h3><a href="https://github.com/sklaokli/miniRT" target="_blank" rel="noopener">miniRT</a></h3>
+              <span class="badge badge-green">105 / 100</span>
+            </div>
+            <p>
+              3D ray tracing engine written in C with MLX42. Implements camera projection, ray&ndash;sphere/plane/cylinder
+              intersections, ambient &amp; diffuse lighting, and real-time shadow casting from <code>.rt</code> scene files.
+            </p>
+            <ul class="tags">
+              <li>C</li>
+              <li>MLX42</li>
+              <li>Linear Algebra</li>
+              <li>3D Graphics</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card card-visual">
+          <a class="media-frame" href="https://github.com/sklaokli/so_long" target="_blank" rel="noopener">
+            <img src="assets/solong-preview.gif" alt="so_long 2D top-down tile game gameplay in MLX42" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <h3><a href="https://github.com/sklaokli/so_long" target="_blank" rel="noopener">so_long</a></h3>
+              <span class="badge badge-green">100 / 100</span>
+            </div>
+            <p>
+              2D top-down tile game built in C with MLX42 featuring sprite rendering, keyboard event loops,
+              and flood-fill path validation. First graphical project and spark for exploring game development.
+            </p>
+            <ul class="tags">
+              <li>C</li>
+              <li>MLX42</li>
+              <li>Flood-Fill</li>
+              <li>2D Game</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <!-- Systems & Infrastructure Grid -->
+      <div class="project-grid">
+        <article class="card">
+          <div class="card-body">
+            <div class="card-top">
+              <h3><a href="https://github.com/sklaokli/webserv" target="_blank" rel="noopener">webserv</a></h3>
+              <span class="badge badge-blue">In Progress</span>
+            </div>
+            <p>
+              Non-blocking HTTP/1.1 web server built from scratch in C++98 using <code>poll()</code> I/O multiplexing,
+              NGINX-style configuration parsing, static/dynamic routing, and CGI execution.
+            </p>
+            <ul class="tags">
+              <li>C++98</li>
+              <li>Sockets</li>
+              <li>poll()</li>
+              <li>HTTP/1.1</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <div class="card-top">
+              <h3><a href="https://github.com/sklaokli/Inception" target="_blank" rel="noopener">Inception</a></h3>
+              <span class="badge badge-yellow">125 / 100</span>
+            </div>
+            <p>
+              Multi-container Docker Compose infrastructure built from scratch on Debian Bookworm:
+              NGINX (TLS), WordPress + PHP-FPM, MariaDB, Redis cache, Adminer, GoAccess, and FTP.
+            </p>
+            <ul class="tags">
+              <li>Docker</li>
+              <li>NGINX</li>
+              <li>MariaDB</li>
+              <li>Redis</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <div class="card-top">
+              <h3><a href="https://github.com/sklaokli/minishell" target="_blank" rel="noopener">minishell</a></h3>
+              <span class="badge badge-green">UNIX</span>
+            </div>
+            <p>
+              POSIX-style UNIX shell written in C with a custom lexer, AST parser, multi-stage pipelines,
+              heredocs, redirections, signal handling, environment expansion, and built-in commands.
+            </p>
+            <ul class="tags">
+              <li>C</li>
+              <li>AST Parser</li>
+              <li>Pipes</li>
+              <li>Signals</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <div class="card-top">
+              <h3><a href="https://github.com/sklaokli/philosophers" target="_blank" rel="noopener">philosophers</a></h3>
+              <span class="badge badge-green">100 / 100</span>
+            </div>
+            <p>
+              Classic Dining Philosophers concurrency simulation in C solving race conditions,
+              starvation, and deadlocks using POSIX threads (<code>pthreads</code>) and mutex synchronization.
+            </p>
+            <ul class="tags">
+              <li>C</li>
+              <li>pthreads</li>
+              <li>Mutexes</li>
+              <li>Concurrency</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <div class="card-top">
+              <h3><a href="https://github.com/sklaokli/dotfiles" target="_blank" rel="noopener">dotfiles</a></h3>
+              <span class="badge badge-mauve">Linux</span>
+            </div>
+            <p>
+              Declarative Debian/Ubuntu keyboard-first workstation setup with <code>--minimal</code> (CLI/server)
+              and <code>--full</code> (desktop) profiles, CI-style Docker container testing, and idempotent scripts.
+            </p>
+            <ul class="tags">
+              <li>Bash</li>
+              <li>Neovim</li>
+              <li>tmux</li>
+              <li>Ghostty</li>
+              <li>keyd</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <div class="card-top">
+              <h3><a href="https://github.com/sklaokli/42-school" target="_blank" rel="noopener">42-school</a></h3>
+              <span class="badge badge-mauve">Hub</span>
+            </div>
+            <p>
+              Curriculum index and local workspace orchestrating all standalone 42 Bangkok repositories—including
+              <code>libft</code> (125), <code>get_next_line</code> (125), <code>minitalk</code> (125),
+              <code>push_swap</code> (118), and <code>cpp00&ndash;09</code>.
+            </p>
+            <ul class="tags">
+              <li>C / C++98</li>
+              <li>Makefile</li>
+              <li>Norminette</li>
+              <li>Valgrind</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Toolbox</p>
+          <h2>Tech Stack &amp; Skills</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <ul class="tags">
+            <li>C</li>
+            <li>C++98 / C++20</li>
+            <li>Bash</li>
+            <li>Python</li>
+            <li>TypeScript</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Systems &amp; Concurrency</h3>
+          <ul class="tags">
+            <li>Linux</li>
+            <li>POSIX Threads</li>
+            <li>Pipes &amp; Signals</li>
+            <li>poll() / epoll</li>
+            <li>GDB &amp; Valgrind</li>
+            <li>strace</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Networking &amp; DevOps</h3>
+          <ul class="tags">
+            <li>Docker &amp; Compose</li>
+            <li>NGINX</li>
+            <li>MariaDB &amp; Redis</li>
+            <li>TCP/IP &amp; CIDR</li>
+            <li>HTTP/1.1 &amp; Sockets</li>
+            <li>UFW &amp; SSH</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Environment</h3>
+          <ul class="tags">
+            <li>Git &amp; lazygit</li>
+            <li>Neovim (LazyVim)</li>
+            <li>tmux</li>
+            <li>Ghostty</li>
+            <li>Make &amp; CMake</li>
+            <li>Debian / Ubuntu</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey & Focus -->
+    <section id="journey" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Background</p>
+          <h2>Education &amp; Journey</h2>
+        </div>
+      </div>
+
+      <div class="journey-grid">
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-date">Aug 2024 &ndash; Present</span>
+            <h3>42 Bangkok &middot; Common Core</h3>
+            <p>
+              Peer-to-peer, project-driven computer science curriculum with no lectures or textbooks.
+              Completed 14/16 projects (all exams Rank 02&ndash;05 passed at 100/100) under strict
+              memory-safety and 42 Norm constraints.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">May 2024</span>
+            <h3>42 Bangkok &middot; Piscine</h3>
+            <p>
+              Started with zero prior programming background in the 4-week intensive C &amp; UNIX
+              bootcamp, building foundations from raw memory and system calls up.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">University</span>
+            <h3>KMITL &middot; King Mongkut&rsquo;s Institute of Technology Ladkrabang</h3>
+            <p>Bangkok, Thailand.</p>
+          </div>
+        </div>
+
+        <aside class="focus-panel">
+          <h3>Next Focus Areas</h3>
+          <p class="focus-intro">
+            After wrapping up <code>webserv</code> and <code>ft_transcendence</code>, I&rsquo;m focusing on:
+          </p>
+          <ol class="focus-list">
+            <li><strong>Game Development</strong> &mdash; game loops, engine architecture, physics, and interactive systems</li>
+            <li><strong>DevOps &amp; Infrastructure</strong> &mdash; containers, networking, automation, and reliable deployment</li>
+            <li><strong>UNIX &amp; Systems</strong> &mdash; OS internals, processes, and low-level engineering</li>
+            <li><strong>Computer Graphics</strong> &mdash; rendering pipelines, math, shaders, and 3D engines</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Let&rsquo;s build something solid.</h2>
+          <p class="contact-text">
+            Open to software engineering internships, systems/backend collaboration, and interesting
+            low-level or infrastructure projects.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:sklaokli@gmail.com">Email Me</a>
+          <a class="btn btn-secondary" href="https://github.com/sklaokli" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/sorawit-klaokliang/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>&copy; <span id="year"></span> Sorawit Klaokliang (<code>sklaokli</code>)</span>
+    <span>Built with plain HTML &amp; CSS &middot; Catppuccin palette</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
